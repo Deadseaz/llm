@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local LLM Management UI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Local LLM Management</h1>
+            <nav>
+                <ul>
+                    <li><a href="#dashboard">Dashboard</a></li>
+                    <li><a href="#extensions">Extensions</a></li>
+                    <li><a href="#terminal">Terminal</a></li>
+                    <li><a href="#file-browser">File Browser</a></li>
+                    <li><a href="#marketplace">Marketplace</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section id="dashboard">
+                <h2>Dashboard</h2>
+                <div id="real-time-data"></div>
+            </section>
+            <section id="extensions">
+                <h2>Extensions</h2>
+                <div id="extension-list"></div>
+            </section>
+            <section id="terminal">
+                <h2>Terminal</h2>
+                <div id="terminal-container"></div>
+            </section>
+            <section id="file-browser">
+                <h2>File Browser</h2>
+                <div id="file-browser-container"></div>
+            </section>
+            <section id="marketplace">
+                <h2>Marketplace</h2>
+                <div id="marketplace-list"></div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; 2025 Local LLM Development Environment</p>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
